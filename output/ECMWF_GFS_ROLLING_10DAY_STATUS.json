@@ -1,6 +1,6 @@
 {
-  "cycle_utc": "2026-12-08T12:00:00Z",
-  "generated_utc": "2026-12-08T19:43:48.766647Z",
+  "cycle_utc": "2026-12-09T12:00:00Z",
+  "generated_utc": "2026-12-09T22:44:22.547575Z",
   "model_count": 2,
   "models": [
     "ECMWF IFS 0.25deg",
@@ -10,82 +10,82 @@
   "daily_windows": [
     {
       "index": 1,
-      "start_utc": "2026-12-08T12:00:00Z",
-      "end_utc": "2026-12-09T12:00:00Z",
-      "start_kuwait": "2026-12-08 15:00",
-      "end_kuwait": "2026-12-09 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D01.png"
-    },
-    {
-      "index": 2,
       "start_utc": "2026-12-09T12:00:00Z",
       "end_utc": "2026-12-10T12:00:00Z",
       "start_kuwait": "2026-12-09 15:00",
       "end_kuwait": "2026-12-10 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D02.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D01.png"
     },
     {
-      "index": 3,
+      "index": 2,
       "start_utc": "2026-12-10T12:00:00Z",
       "end_utc": "2026-12-11T12:00:00Z",
       "start_kuwait": "2026-12-10 15:00",
       "end_kuwait": "2026-12-11 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D03.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D02.png"
     },
     {
-      "index": 4,
+      "index": 3,
       "start_utc": "2026-12-11T12:00:00Z",
       "end_utc": "2026-12-12T12:00:00Z",
       "start_kuwait": "2026-12-11 15:00",
       "end_kuwait": "2026-12-12 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D04.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D03.png"
     },
     {
-      "index": 5,
+      "index": 4,
       "start_utc": "2026-12-12T12:00:00Z",
       "end_utc": "2026-12-13T12:00:00Z",
       "start_kuwait": "2026-12-12 15:00",
       "end_kuwait": "2026-12-13 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D05.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D04.png"
     },
     {
-      "index": 6,
+      "index": 5,
       "start_utc": "2026-12-13T12:00:00Z",
       "end_utc": "2026-12-14T12:00:00Z",
       "start_kuwait": "2026-12-13 15:00",
       "end_kuwait": "2026-12-14 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D06.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D05.png"
     },
     {
-      "index": 7,
+      "index": 6,
       "start_utc": "2026-12-14T12:00:00Z",
       "end_utc": "2026-12-15T12:00:00Z",
       "start_kuwait": "2026-12-14 15:00",
       "end_kuwait": "2026-12-15 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D07.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D06.png"
     },
     {
-      "index": 8,
+      "index": 7,
       "start_utc": "2026-12-15T12:00:00Z",
       "end_utc": "2026-12-16T12:00:00Z",
       "start_kuwait": "2026-12-15 15:00",
       "end_kuwait": "2026-12-16 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D08.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D07.png"
     },
     {
-      "index": 9,
+      "index": 8,
       "start_utc": "2026-12-16T12:00:00Z",
       "end_utc": "2026-12-17T12:00:00Z",
       "start_kuwait": "2026-12-16 15:00",
       "end_kuwait": "2026-12-17 15:00",
-      "image": "ECMWF_GFS_ROLLING_10DAY_D09.png"
+      "image": "ECMWF_GFS_ROLLING_10DAY_D08.png"
     },
     {
-      "index": 10,
+      "index": 9,
       "start_utc": "2026-12-17T12:00:00Z",
       "end_utc": "2026-12-18T12:00:00Z",
       "start_kuwait": "2026-12-17 15:00",
       "end_kuwait": "2026-12-18 15:00",
+      "image": "ECMWF_GFS_ROLLING_10DAY_D09.png"
+    },
+    {
+      "index": 10,
+      "start_utc": "2026-12-18T12:00:00Z",
+      "end_utc": "2026-12-19T12:00:00Z",
+      "start_kuwait": "2026-12-18 15:00",
+      "end_kuwait": "2026-12-19 15:00",
       "image": "ECMWF_GFS_ROLLING_10DAY_D10.png"
     }
   ],
@@ -98,14 +98,14 @@
           0.0,
           0.0,
           0.0,
+          6.3,
           0.0,
-          0.7,
           0.0,
           0.0,
           0.0,
           0.0
         ],
-        "total_10d_mm": 0.7
+        "total_10d_mm": 6.3
       },
       "GFS": {
         "daily_mm": [
@@ -113,14 +113,14 @@
           0.0,
           0.0,
           0.0,
+          0.2,
           0.0,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.1
+          0.2,
+          0.0
         ],
-        "total_10d_mm": 0.1
+        "total_10d_mm": 0.4
       }
     },
     "Hafar Al Batin": {
@@ -130,14 +130,14 @@
           0.0,
           0.0,
           0.0,
+          2.9,
           0.0,
-          1.0,
           0.0,
           0.0,
           0.0,
           0.0
         ],
-        "total_10d_mm": 1.0
+        "total_10d_mm": 2.9
       },
       "GFS": {
         "daily_mm": [
@@ -145,14 +145,14 @@
           0.0,
           0.0,
           0.0,
+          0.9,
           0.0,
           0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.3
+          0.1,
+          0.4,
+          0.0
         ],
-        "total_10d_mm": 0.3
+        "total_10d_mm": 1.4
       }
     },
     "Kuwait City": {
@@ -163,13 +163,13 @@
           0.0,
           0.0,
           0.0,
-          0.5,
-          2.7,
+          0.0,
+          0.0,
           0.0,
           0.0,
           0.0
         ],
-        "total_10d_mm": 3.2
+        "total_10d_mm": 0.0
       },
       "GFS": {
         "daily_mm": [
@@ -179,12 +179,12 @@
           0.0,
           0.0,
           0.0,
+          0.1,
+          0.2,
           0.0,
-          0.0,
-          0.0,
-          0.1
+          0.0
         ],
-        "total_10d_mm": 0.1
+        "total_10d_mm": 0.4
       }
     }
   },
